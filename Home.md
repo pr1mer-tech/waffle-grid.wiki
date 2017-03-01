@@ -12,9 +12,6 @@ This wiki contains all the information you need to get started with the waffle g
 *Although the table of contents does exist, the docs are currently still being written.*
 
 - [Getting started](https://github.com/lucasgruwez/waffle-grid/wiki/Getting-Started)
-  - CDN
-  - Package manager
-  - Download
 - Using the grid
   - Basics
   - Pulls and pushes
