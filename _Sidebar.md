@@ -1,7 +1,4 @@
 - [Getting started](https://github.com/lucasgruwez/waffle-grid/wiki/Getting-Started)
-  - CDN
-  - Package manager
-  - Download
 - Using the grid
   - Basics
   - Pulls and pushes
