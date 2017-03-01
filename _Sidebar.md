@@ -1,7 +1,7 @@
 - [Getting started](https://github.com/lucasgruwez/waffle-grid/wiki/Getting-Started)
-- Using the grid
-  - Basics
-  - Pulls and pushes
-  - Responsiveness
-  - Helper classes
-  - Customizing the grid
+- [Using the grid](https://github.com/lucasgruwez/waffle-grid/wiki/Using-the-grid)
+  - [Basics](https://github.com/lucasgruwez/waffle-grid/wiki/Using-the-grid#basics)
+  - [Pulls and pushes](https://github.com/lucasgruwez/waffle-grid/wiki/Using-the-grid#pulls-and-pushes)
+  - [Responsiveness](https://github.com/lucasgruwez/waffle-grid/wiki/Using-the-grid#responsiveness)
+  - [Helper classes](https://github.com/lucasgruwez/waffle-grid/wiki/Using-the-grid#helper-classes)
+  - [Customizing the grid](https://github.com/lucasgruwez/waffle-grid/wiki/Using-the-grid#customizing-the-grid)
