@@ -41,7 +41,7 @@ The waffle grid allows you to resize your columns according to the device size. 
 <div class="grid">
   <div class="row">
     <div class="col col-2-of-8 col-m-1-of-4 col-s-1-of-2"></div>
-    <div class="col col-3-of-8 col-m-2-of-4 s-half-width"></div>
+    <div class="col col-3-of-8 col-m-2-of-4 col-s-2-of-4"></div>
     <div class="col col-1-of-8 m-hide"></div>
     <div class="col col-2-of-8 col-m-1-of-4 s-hide"></div>
   </div>
@@ -50,7 +50,7 @@ The waffle grid allows you to resize your columns according to the device size. 
 
 ## Helper classes
 
-The waffle grid includes a bunch of helper classes, like: `.center`, `.m-hide`, `.s-hide`, `.m-only`, `.s-only` `.m-vertical` and `.s-vertical`. These classes pretty much do what they say...
+The waffle grid includes a bunch of helper classes, like: `.center`, `.m-hide`, `.s-hide`, `.m-only`, `.s-only`... These classes pretty much do what they say. Feel free to read the [source code](https://unpkg.com/waffle-grid/src/waffle-grid.scss), as it is under 150 lines and it might help you better understand the grid. 
 
 ## Customizing the grid
 
