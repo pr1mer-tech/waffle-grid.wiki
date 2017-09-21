@@ -58,19 +58,17 @@ The waffle grid includes a bunch of helper classes, like: `.center`, `.m-hide`, 
 The waffle grid features variables at the top of the `.scss` file, which all have the `!default` tag so that they can easily be overwritten in your own `.scss` file.
 
 
-| Variable name     | Default value | Description                                                 |
-|-------------------|---------------|-------------------------------------------------------------|
-| $grid-classname   | "grid"        | Class used to identify the grid                             |
-| $row-classname    | "row"         | Class used to identify a row                                |
-| $column-classname | "col"         | Class used to identify a column                             |
-| $grid-columns     | (4, 8, 12)    | Column amounts, results in: `.col-n-of-4`, or `.col-n-of-8` |
-| $m-columns        | (2, 4, 6, 8)  | Column amounts for medium devices                           |
-| $s-columns        | (2, 4, 6)     | Column amounts for small devices                            |
-| $gutter-width     | 20px          | Gutter width                                                |
-| $grid-width       | 960px         | Grid width, it will be automatically centered on the page   |
-| $grid-max-width   | 80%           | Grid max width, in case $grid-width is to large             |
-| $pushes           | true          | If true, push classes are generated                         |
-| $pulls            | true          | If true, pull classes are generated                         |
-| $bp-medium        | 840px         | Breakpoint for medium devices                               |
-| $bp-small         | 480px         | Breakpoint for small devices                                |
+| Variable name        | Default value               | Description                                                 |
+|----------------------|-----------------------------|-------------------------------------------------------------|
+| $grid-classname      | "grid"                      | Class used to identify the grid                             |
+| $row-classname       | "row"                       | Class used to identify a row                                |
+| $column-classname    | "col"                       | Class used to identify a column                             |
+| $container-classname | "col"                       | Class used to identify a column                             |
+| $grid-columns        | (4, 8, 12)                  | Column amounts, results in: `.col-n-of-4`, or `.col-n-of-8` |
+| $gutter-width        | 20px                        | Gutter width                                                |
+| $grid-width          | 960px                       | Grid width, it will be automatically centered on the page   |
+| $grid-max-width      | 80%                         | Grid max width, in case $grid-width is to large             |
+| $pushes              | true                        | If true, push classes are generated                         |
+| $pulls               | true                        | If true, pull classes are generated                         |
+| $breakpoints         | (m: (840px, (4, 6, 8)) ...) | Breakpoint object. Structure: name: (screen-width, column-amounts) |
 
