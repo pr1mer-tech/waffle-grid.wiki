@@ -63,6 +63,7 @@ The waffle grid features variables at the top of the `.scss` file, which all hav
 | $grid-classname      | "grid"                      | Class used to identify the grid                             |
 | $row-classname       | "row"                       | Class used to identify a row                                |
 | $column-classname    | "col"                       | Class used to identify a column                             |
+| $helper-prefix       | ""                          | Prefix for the helper classes   		                       |
 | $container-classname | "col"                       | Class used to identify a column                             |
 | $grid-columns        | (4, 8, 12)                  | Column amounts, results in: `.col-n-of-4`, or `.col-n-of-8` |
 | $gutter-width        | 20px                        | Gutter width                                                |
